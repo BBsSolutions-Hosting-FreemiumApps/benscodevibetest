@@ -1,2 +1,3 @@
 # benscodevibetest
-BB&amp;S leadformulier contactpagina (recreated from Figma Make design) - private test repo met GitHub Pages vanaf main /
+
+Privé testrepository onder `BBsSolutions-Hosting-FreemiumApps`. Bevat een statische herbouw van de BB&S leadformulier-contactpagina (naar het Figma Make-ontwerp) als `index.html`, gepubliceerd via GitHub Pages vanaf de `main`-branch (root `/`).
